@@ -1,4 +1,6 @@
 Welcome to the [Fireworks] Core wiki!
+
 This addon was sponsored by open source project [VideoSegments](https://www.videosegments.org/) - enhance your experience with YouTube!
 
 [Here](https://github.com/alextheregent/fireworks_core/wiki/List-of-Addons) you can find list of addons for this plugin.
+[Here](https://github.com/alextheregent/fireworks_core/wiki/List-of-Particles) you can find list of particles.
