@@ -1,5 +1,4 @@
 # Fireworks [YouTube Preview](https://www.youtube.com/watch?v=eapbICzHH8Y)
-
 ## firework_beehive_01
 ![](https://i.imgur.com/be6v5c4.jpg)
 
@@ -30,7 +29,7 @@
 ## firework_willow_01
 ![](https://i.imgur.com/sOGkgcJ.jpg)
 
-# Fountains (YouTube Preview)[]
+# Fountains
 ## fountain_01
 ![](https://i.imgur.com/95BRzSi.jpg)
 
